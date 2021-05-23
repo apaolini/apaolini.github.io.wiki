@@ -279,6 +279,8 @@ In shell, generate arbitrary strings by expanding a list. Example:
     openssl s_client -connect secure.example.com:443 -cert ./mycert.pem -key ./mykey.pem -CAfile ./myprivateCA.pem -msg -debug
     curl -k --cert ./mycert.pem --key ./mykey.pem "https://secure.example.com/"
     curl --cacert ./myprivateCA.pem --cert ./mycert.pem --key ./mykey.pem "https://secure.example.com/"
+    curl --cert-type P12 --cert ./mycert.pfx:itsasecret https://secure.example.com/
+
 ### Show certificate chain
 
     # No SNI
