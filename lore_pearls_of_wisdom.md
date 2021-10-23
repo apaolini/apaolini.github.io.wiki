@@ -169,6 +169,12 @@ Corollary:
 
 _- Unknown_
 
+##### Parkinson's law
+
+> Work expands so as to fill the time available for its completion.
+
+_-  Cyril Northcote Parkinson_
+
 ## Links
 
 
