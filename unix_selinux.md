@@ -43,4 +43,11 @@ If you have the module file in text format in ''my-daemon.te'' :
 	semodule -X 300 -i my-daemon.pp
 	rm my-daemon.mod  my-daemon.pp  my-daemon.te
 
+## Restore
+### Restore labels for a file
 
+    restorecon -v myfile
+
+### Relabel filesystem
+
+`touch /.autorelabel` and reboot
