@@ -33,7 +33,7 @@ Install the new module with priority 300
 
 Now you can remove the *.te and the *.pp file
 
-## Install a policy module form a .te file
+## Install a policy module from a .te file
 
 If you have the module file in text format in ''my-daemon.te'' :
 
