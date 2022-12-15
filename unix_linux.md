@@ -216,8 +216,8 @@ firewall-cmd --permanent --zone=public --add-service=my-gre-pptp
 
 ## Systemd
 
-See the [Systemd](unix/systemd) cheatsheet.
+See the [Systemd](unix_systemd) cheatsheet.
 
 ## SElinux
 
-See the [SELinux](unix/selinux) cheatsheet.
+See the [SELinux](unix_selinux) cheatsheet.

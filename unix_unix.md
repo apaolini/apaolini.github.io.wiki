@@ -108,7 +108,7 @@ To show the memory map of a process (Linux, Solaris):
 
 In Linux, Solaris you use `**getfacl**(1)` and `**setfacl**(1)`.
 
-For Mac Os X there are [specific options](apple/sysadm#posix_acls) for chmod(1).
+For Mac Os X there are [specific options](apple_sysadm#posix_acls) for chmod(1).
 
 ## Debugging a shell script
 

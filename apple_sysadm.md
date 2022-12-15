@@ -207,7 +207,7 @@ Modify the file flags (like `uchg, hidden` ... ) with the **`chflags(1)`** comma
 
 ## strace in Leopard
 
-It's called `dtruss`, and is based on [unix:dtrace](unix/dtrace)
+It's called `dtruss`, and is based on [unix:dtrace](unix_dtrace)
 
 ## Put the machine to sleep
 

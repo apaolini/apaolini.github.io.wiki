@@ -21,7 +21,7 @@ To check for the right values you can use the [ mqconfig](http://www-01.ibm.com/
 
 ## Reason codes
 
-Here's a list of MQ7 [Reason Codes](middleware/mq-reasoncodes)
+Here's a list of MQ7 [Reason Codes](middleware_mq-reasoncodes)
 
 ## Recipes
 
