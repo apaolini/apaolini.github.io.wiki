@@ -130,7 +130,7 @@ Use  **`set -euo pipefail`**:
     alias __B=$(print '\0016') # ^N = down = next command
     
 
- ===== In-place editing =====
+ ## In-place editing ##
 
     perl -i.bak -pe 's/foo/bar/g' *.txt
     ruby -i.bak -pe '$_.gsub!(/foo/,"bar")' *.txt
